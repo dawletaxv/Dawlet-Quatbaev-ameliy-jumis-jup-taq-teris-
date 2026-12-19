@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="dawlet quatbaev"/>
+        <attribute name="authors" value="8Jup2"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 04:32:34 "/>
+        <attribute name="created" value="OEp1cDI7RElHSVRBTF9VWjsyMDI2LTEyLTE5OyIwNDoxOToyMSAiOzIzODQ="/>
+        <attribute name="edited" value="OEp1cDI7RElHSVRBTF9VWjsyMDI2LTEyLTE5OyIwNDozMjozNCAiOzE7MjQ5MQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="juwap" type="String" array="False" size=""/>
+            <declare name="dawam" type="Boolean" array="False" size=""/>
+            <assign variable="dawam" expression="true"/>
+            <while expression="dawam == true">
+                <output expression="&quot;San kirgizi&#324;:&quot;" newline="True"/>
+                <input variable="n"/>
+                <if expression="n &lt; 0">
+                    <then>
+                        <output expression="&quot;Bul teris san&quot;" newline="True"/>
+                        <assign variable="dawam" expression="false"/>
+                    </then>
+                    <else>
+                        <if expression="n % 2 == 0">
+                            <then>
+                                <output expression="&quot;Jup san&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <output expression="&quot;Taq san&quot;" newline="True"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+                <output expression="&quot;J&#225;ne san kiritesizbe? (awa/yaq)&quot;" newline="True"/>
+                <input variable="juwap"/>
+                <if expression="juwap == &quot;awa&quot; or juwap == &quot;Awa&quot; or juwap == &quot;AWA&quot;">
+                    <then>
+                        <assign variable="dawam" expression="true"/>
+                    </then>
+                    <else>
+                        <assign variable="dawam" expression="false"/>
+                    </else>
+                </if>
+            </while>
+        </body>
+    </function>
+</flowgorithm>
